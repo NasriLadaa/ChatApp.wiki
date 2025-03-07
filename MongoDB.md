@@ -5,7 +5,7 @@ Follow these steps to create your MongoDB Atlas account and set up a cloud datab
 ## Step 1: Create an Atlas Account
 1. Go to the [MongoDB Atlas registration page](https://www.mongodb.com/cloud/atlas/register).
 2. Fill in the required details and complete the registration process.
-
+![mongoReg](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image13.png)
 ## Step 2: Verify Your Email
 1. Check your inbox for a verification email from MongoDB Atlas.
 2. Click on the verification link to activate your account.
@@ -13,16 +13,17 @@ Follow these steps to create your MongoDB Atlas account and set up a cloud datab
 ## Step 3: Deploy Your Cloud Database
 1. **Click on "Create a Free Cluster"**:
    - This will guide you through the process of creating your cloud-hosted database.
-   
+   ![createcluster](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image1.png)
 2. **Pick your Cloud Provider and Region**:
    - Choose the cloud provider and region closest to you. For example:
      - **AWS** (Amazon Web Services)
      - **UAE, Bahrain**
    - Select the **Free Tier** option.
-
+![freeTier](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image2.png)
+![cluster](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image3.png)
 ## Step 4: Set Up Username and Password
 1. **Create your database user**:
-
+![usernameAndPassword](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image4.png)
    
 2. Your IP address will be automatically set to access the database as an Admin.
 
