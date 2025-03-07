@@ -34,4 +34,4 @@ Follow these steps to create your MongoDB Atlas account and set up a cloud datab
 2. Wait for the deployment to complete (this may take a few minutes).
 
 ## Step 6: Close
-1. Once your cluster is ready, you can close the setup window.
+1. Once your cluster is ready, you can close the setup window. Now you can launch your cluster!
