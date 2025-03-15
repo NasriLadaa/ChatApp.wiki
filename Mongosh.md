@@ -57,4 +57,6 @@ Follow these steps to connect to your MongoDB cluster using mongosh.
 
 ![ConnectionStr](https://github.com/NasriLadaa/ChatApp/blob/main/docs/image11.png)
 
+inside .env file in server folder, the password of Atlas account should be set inside the Database Access (Admin password) before using it.
+
 You should now be connected to your remote MongoDB database!
